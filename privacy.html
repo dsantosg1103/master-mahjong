@@ -69,7 +69,7 @@
 <main>
 
 <h1>Master Mahjong Privacy Policy</h1>
-<p class="updated">Last updated: December 9, 2026</p>
+<p class="updated">Last updated: December 14, 2026</p>
 
 <div class="short">
 <strong>The short version</strong>
@@ -77,7 +77,8 @@
   <li>There is no account and no sign-in.</li>
   <li>Your games, cards, settings, progress and photo are kept on your phone.</li>
   <li>The app has no ads, no analytics tools and no tracking across other apps or websites. We do not sell your data.</li>
-  <li>Something leaves your phone only when you use the AI tutor (including the AI's explanation of the daily puzzle), when you have the AI read photos of your card, when you send us feedback, and, on an iPhone, once for a device check. This page lists exactly what is sent each time.</li>
+  <li>Something leaves your phone only when you use the AI tutor (including the AI's explanation of the daily puzzle), when you have the AI read photos of your card, when you send us feedback or answer "How was this game?", when you have a membership, and, on an iPhone, once for a device check. This page lists exactly what is sent each time.</li>
+  <li>Purchases are made through Apple. We never see your name, your email or your payment details.</li>
 </ul>
 </div>
 
@@ -93,7 +94,7 @@
   <li><a href="#iphone">The iPhone check</a></li>
   <li><a href="#logs">Server logs</a></li>
   <li><a href="#others">Companies that help us</a></li>
-  <li><a href="#notif">Reminders and ratings</a></li>
+  <li><a href="#notif">Reminders, ratings and purchases</a></li>
   <li><a href="#choices">Your choices and deleting your data</a></li>
   <li><a href="#children">Children</a></li>
   <li><a href="#changes">Changes</a></li>
@@ -105,7 +106,7 @@
 <p>Questions, or a request to see or delete your data: <a href="mailto:mastermahjong.app@outlook.com">mastermahjong.app@outlook.com</a>.</p>
 
 <h2 id="phone">2. What stays on your phone</h2>
-<p>These are saved on your phone. We do not receive them, except the parts listed in sections 4 to 8 when you use those features:</p>
+<p>These are saved on your phone. We do not receive them, except the parts listed in sections 4 to 8 and 11 when you use those features:</p>
 <ul>
   <li>Your cards, including any card you import, type in or scan.</li>
   <li>The photos you take to scan a card, and the small strips of them the app keeps to show you each hand. The strips stay on this phone only, are left out of your phone's backup, and are deleted with the card.</li>
@@ -120,17 +121,17 @@
 <p>Your phone's own backup (for example iCloud or Google backup) may include these files, under your account with Apple or Google. We cannot see that backup.</p>
 
 <h2 id="code">3. Your phone's code</h2>
-<p>The first time you agree to the AI tutor's notice or the AI card reader's notice, or send us feedback, the app makes a private key on your phone. From it, the app makes a short code for your phone, like <code>MJ4F-7K2Q-XH3D</code>. We call it your phone's code. It is not your name, your email or your phone number, and it is not shared with other apps.</p>
+<p>The first time you agree to the AI tutor's notice or the AI card reader's notice, send us feedback, or have a membership, the app makes a private key on your phone. From it, the app makes a short code for your phone, like <code>MJ4F-7K2Q-XH3D</code>. We call it your phone's code. It is not your name, your email or your phone number, and it is not shared with other apps.</p>
 <p>Every request the app sends to our server carries this code and a signature: a number your phone works out with the private key, which proves the request really came from your phone. The private key itself never leaves your phone.</p>
 <p>You can see your code on the Send feedback screen in Profile, under "This phone's code". Include it if you write to us about your data.</p>
 <p>On an iPhone, the private key may stay in the phone's secure storage after you uninstall the app, so a reinstall may keep the same code. On Android, a reinstall makes a new code.</p>
 
 <h2 id="tutor">4. The AI tutor</h2>
 <p>Before the tutor sends anything, the app shows a notice and asks you to agree. If you do not agree, the tutor sends nothing. You can turn the tutor off at any time with "Bird at the table" in Profile.</p>
-<p><strong>Who can ask the AI.</strong> For now, questions to the AI are open only to phones on our free-access list: people we invite, such as testers, family and friends. On every other phone the bird gives only its free help, worked out on the phone, and no question is sent.</p>
-<p><strong>Checking the list.</strong> After you agree to the notice, each time you open the tutor or finish a hand, until the app knows your phone is on the list, it sends your phone's code and the signature, and nothing else, to ask. This check never reaches the AI.</p>
+<p><strong>Who can ask the AI.</strong> Questions to the AI are open to phones on our free-access list (people we invite, such as testers, family and friends), to members (phones with a membership bought in the App Store, section 11), and, to try it, for 5 answers in all on each iPhone that passed the iPhone check (section 8). A hand review is for members and the list. On every other phone the bird gives only its free help, worked out on the phone, and no question is sent.</p>
+<p><strong>Checking the list.</strong> After you agree to the notice, each time you open the tutor or finish a hand, until the app knows your phone is on the list or a member, it sends your phone's code and the signature, and nothing else, to ask. This check never reaches the AI.</p>
 <p><strong>The free-access list.</strong> When we invite someone, we keep their phone's code, the name of the person we invited (so we know whose phone it is), the kind of access, and the date it ends, if any. When the invitation ends the line stops working, and we delete it when you ask.</p>
-<p><strong>When you ask a question or ask for a hand review</strong> (only on phones on the list), the app sends:</p>
+<p><strong>When you ask a question or ask for a hand review</strong> (only on phones that may ask), the app sends:</p>
 <ul>
   <li>What you could see at a real table: your tiles, the groups called, the discards and your Charleston.</li>
   <li>What the app worked out on your phone from your card: your closest hands, how far you are from each, and the moves it suggests. For a hand review, the moves that cost you the most.</li>
@@ -139,7 +140,7 @@
   <li>The app version, your language, your phone's code and the signature.</li>
 </ul>
 <p>It never sends the other players' hidden tiles, the wall, the text of any card, your name, your photo or your email.</p>
-<p>Our server passes the request to an AI model (Claude, made by Anthropic), sends the answer back to you, and does not keep the question or the answer. It keeps only a count of questions per phone code, to apply daily and monthly limits. Those counts delete themselves within about 13 months (400 days).</p>
+<p>Our server passes the request to an AI model (Claude, made by Anthropic), sends the answer back to you, and does not keep the question or the answer. It keeps only a count of questions per phone code, to apply daily and monthly limits. Those counts delete themselves within about 13 months (400 days). On a phone trying the 5 free answers it also counts how many it has had; that count has no end date, because it is what makes the 5 once per phone, and we delete it when you ask.</p>
 
 <h2 id="puzzle">5. The puzzle of the day</h2>
 <p>The puzzle of the day is chosen on your phone, and your answer never leaves your phone.</p>
@@ -159,11 +160,11 @@
 <p>Our server keeps a copy of everything you sent, including your email, and deletes that copy by itself 180 days after it arrives.</p>
 <p>It also files your message, screenshot and the details above as a report in a private GitHub repository that only our team can see. Your email is not put in that report. Reports stay there until we delete them, which we do when you ask.</p>
 <p>We read every message, and may use AI tools to help sort reports and reproduce problems. Your email is used only to answer you. A phone can send 5 messages a day.</p>
+<p>The quick "How was this game?" answer that the app asks for after a game, at most once a month, is sent the same way when you tap "Send to us": your stars (1 to 5) and your note, if you write one, with the details above and no screenshot or email. It goes only to us, never to the App Store, and it does not change anything in the app.</p>
 
 <h2 id="reader">7. The AI card reader</h2>
-<p><strong>This feature is switched off for now.</strong> We switch it on later from our server. While it is off, our server turns the photos away without storing them or passing them to the AI, and your phone reads your card itself, as it always has.</p>
 <p>You can photograph your own paper card to add it to the app. Your phone reads the photos itself. Before the first card the AI reads, the app shows a notice and asks you to agree. If you answer "Not now", nothing is sent and your phone's own reading is what you get. The notice is shown only until you answer Yes: after that, the AI reads each card you scan without asking again.</p>
-<p><strong>Who can use it.</strong> Like questions to the tutor, for now the AI reader is open only to phones on our free-access list (section 4).</p>
+<p><strong>Who can use it.</strong> It is free for everyone, with or without a membership: every iPhone that passed the iPhone check (section 8) can have the AI read up to 2 cards in any 30 days (phones on our free-access list may have more). To keep the cost in check, the reader also has a monthly limit for everyone together. When that limit is reached, or when we switch the reader off from our server, the server turns the photos away without storing them or passing them to the AI, and your phone reads your card itself, as it always has.</p>
 <p><strong>What is sent, and why.</strong> Only to read your card, the app sends:</p>
 <ul>
   <li>One photo of each page of your card (three at most), made smaller on your phone, without hidden details such as where the picture was taken.</li>
@@ -190,14 +191,18 @@
   <li><strong>Amazon Web Services</strong> runs our server and stores the data described on this page, in the United States. It also runs the AI model for the tutor, through Amazon Bedrock.</li>
   <li><strong>Anthropic</strong>, the maker of the AI model, receives the same tutor request directly only when Amazon's service is too busy to answer. For now it also receives the photos of your card from our server and reads them (section 7), and deletes them within 30 days.</li>
   <li><strong>GitHub</strong> stores the private feedback reports.</li>
-  <li><strong>Apple</strong> provides the iPhone check (section 8).</li>
+  <li><strong>Apple</strong> provides the iPhone check (section 8) and sells the membership and the tile sets (section 11).</li>
 </ul>
 <p>Under their terms for business customers, Amazon and Anthropic do not use these requests or photos to train their AI models.</p>
-<p>Our server is in the United States, so if you use the tutor or the AI card reader, or send feedback, from another country, including Mexico, that data travels to the United States. It is sent over an encrypted connection (HTTPS).</p>
+<p>Our server is in the United States, so if you use the tutor or the AI card reader, send feedback, or have a membership, from another country, including Mexico, that data travels to the United States. It is sent over an encrypted connection (HTTPS).</p>
 
-<h2 id="notif">11. Reminders and ratings</h2>
+<h2 id="notif">11. Reminders, ratings and purchases</h2>
 <p>If you turn on the daily reminder, your phone schedules it by itself. There is no push service, and no reminder data is sent to us. You can turn it off in Profile or in your phone's settings.</p>
-<p>Now and then the app may show the App Store or Google Play rating prompt. That prompt belongs to Apple or Google; we do not learn who rated or what they said.</p>
+<p>Now and then the app may show the App Store or Google Play rating prompt. That prompt belongs to Apple or Google; we do not learn who rated or what they said. Our own "How was this game?" question is different: section 6 says what it sends.</p>
+<p><strong>Purchases.</strong> The membership and the tile sets are sold by Apple through the App Store, under your Apple Account. Apple handles the payment, any free days and any refund; we never see your name, your email, your Apple Account or your payment details.</p>
+<p>When you have a membership, the app sends our server Apple's signed record of it, with your phone's code and the signature, so the bird answers you as a member. Apple's record names the plan, its purchase numbers, when it started and when it ends, the App Store country and price, whether it came from an offer code, and whether it is a test purchase. We keep only the plan, the purchase numbers, when it ends and whether it is a test, with your phone's code, until about 30 days after the membership ends. One membership works this way on up to 5 phones.</p>
+<p>If we give you an offer code, you use it on Apple's own code screen ("I have a code" in the app opens it) or through our link to that screen. Apple checks the code. We do not learn who used it, except through Apple's record above once it gives you a membership.</p>
+<p>A tile set you buy is recorded only on your phone and in your Apple Account; nothing about it is sent to us.</p>
 
 <h2 id="choices">12. Your choices and deleting your data</h2>
 <ul>
@@ -205,7 +210,7 @@
   <li>Before your first Yes to the AI card reader's notice, you can scan a card without sending its photos: answer "Not now" and nothing is sent. After you have said Yes, the notice is not shown again; to stop sending photos, type a card in or import a card file instead of scanning, which sends nothing, or write to us at <a href="mailto:mastermahjong.app@outlook.com">mastermahjong.app@outlook.com</a> with your phone's code.</li>
   <li>You can start your hand statistics over in Profile.</li>
   <li>To delete what the app keeps on your phone, uninstall it, and delete any phone backup that holds it. This does not delete what our server holds.</li>
-  <li>To see or delete what we hold for your phone's code (your feedback messages and reports, your question counts, your card reading dates, your iPhone check record and any free-access line), write to <a href="mailto:mastermahjong.app@outlook.com">mastermahjong.app@outlook.com</a> with your phone's code. We reply within 20 days.</li>
+  <li>To see or delete what we hold for your phone's code (your feedback messages and reports, your question counts and free-answer count, your card reading dates, your iPhone check record, your membership record and any free-access line), write to <a href="mailto:mastermahjong.app@outlook.com">mastermahjong.app@outlook.com</a> with your phone's code. We reply within 20 days.</li>
 </ul>
 
 <h2 id="children">13. Children</h2>
