@@ -69,7 +69,7 @@
 <main>
 
 <h1>Master Mahjong Privacy Policy</h1>
-<p class="updated">Last updated: December 14, 2026</p>
+<p class="updated">Last updated: December 26, 2026</p>
 
 <div class="short">
 <strong>The short version</strong>
@@ -111,7 +111,7 @@
   <li>Your cards, including any card you import, type in or scan.</li>
   <li>The photos you take to scan a card, and the small strips of them the app keeps to show you each hand. The strips stay on this phone only, are left out of your phone's backup, and are deleted with the card.</li>
   <li>Your settings: the name and avatar you pick for the table, tile look, light or dark, language, how well the opponents play, your level, sound, and reminders.</li>
-  <li>Your profile photo, if you choose one. The app asks for your camera or photos only when you tap to add a photo, and keeps a small square copy on your phone.</li>
+  <li>Your profile photo, if you choose one. The app asks for your camera or photos only when you tap to add a photo, scan a card or add a screenshot. Of your profile photo it keeps a small square copy on your phone.</li>
   <li>Your progress: your streak, stars, puzzle answers, hand results and times, lessons, practice drills, and your weekly summary.</li>
   <li>The game in progress, so you can resume it.</li>
   <li>The times of day you usually play, used only to time your reminder.</li>
@@ -133,14 +133,14 @@
 <p><strong>The free-access list.</strong> When we invite someone, we keep their phone's code, the name of the person we invited (so we know whose phone it is), the kind of access, and the date it ends, if any. When the invitation ends the line stops working, and we delete it when you ask.</p>
 <p><strong>When you ask a question or ask for a hand review</strong> (only on phones that may ask), the app sends:</p>
 <ul>
-  <li>What you could see at a real table: your tiles, the groups called, the discards and your Charleston.</li>
+  <li>What you could see at a real table: your tiles, the groups called, the discards, your Charleston, whose turn it is, how many tiles are left, and the names the app gave the computer players and where they sit.</li>
   <li>What the app worked out on your phone from your card: your closest hands, how far you are from each, and the moves it suggests. For a hand review, the moves that cost you the most.</li>
   <li>The question you picked or typed (up to 500 characters), and your last few questions and answers from the same hand.</li>
   <li>Only if you ask what to work on: how many of your recent hands (20 at most) had each kind of mistake, as numbers only.</li>
   <li>The app version, your language, your phone's code and the signature.</li>
 </ul>
-<p>It never sends the other players' hidden tiles, the wall, the text of any card, your name, your photo or your email.</p>
-<p>Our server passes the request to an AI model (Claude, made by Anthropic), sends the answer back to you, and does not keep the question or the answer. It keeps only a count of questions per phone code, to apply daily and monthly limits. Those counts delete themselves within about 13 months (400 days). On a phone trying the 5 free answers it also counts how many it has had; that count has no end date, because it is what makes the 5 once per phone, and we delete it when you ask.</p>
+<p>It never sends the other players' hidden tiles, which tiles are left in the wall, the text of any card, your name, your photo or your email.</p>
+<p>Our server passes the request to an AI model (Claude, made by Anthropic), sends the answer back to you, and does not keep the question or the answer. Apart from the logs in section 9, it keeps only a count of questions per phone code, to apply daily and monthly limits. Those counts delete themselves within about 13 months (400 days). On a phone trying the 5 free answers it also counts how many it has had; that count has no end date, because it is what makes the 5 once per phone, and we delete it when you ask.</p>
 
 <h2 id="puzzle">5. The puzzle of the day</h2>
 <p>The puzzle of the day is chosen on your phone, and your answer never leaves your phone.</p>
@@ -164,32 +164,32 @@
 
 <h2 id="reader">7. The AI card reader</h2>
 <p>You can photograph your own paper card to add it to the app. Your phone reads the photos itself. Before the first card the AI reads, the app shows a notice and asks you to agree. If you answer "Not now", nothing is sent and your phone's own reading is what you get. The notice is shown only until you answer Yes: after that, the AI reads each card you scan without asking again.</p>
-<p><strong>Who can use it.</strong> It is free for everyone, with or without a membership: every iPhone that passed the iPhone check (section 8) can have the AI read up to 2 cards in any 30 days (phones on our free-access list may have more). To keep the cost in check, the reader also has a monthly limit for everyone together. When that limit is reached, or when we switch the reader off from our server, the server turns the photos away without storing them or passing them to the AI, and your phone reads your card itself, as it always has.</p>
+<p><strong>Who can use it.</strong> It is free for everyone, with or without a membership: every iPhone that passed the iPhone check (section 8) can have the AI read up to 2 cards in any 30 days (phones on our free-access list may have more). To keep the cost in check, the reader also has a daily and a monthly limit for everyone together, and reads only a few cards at once. When a limit is reached, or when we switch the reader off from our server, the server turns the photos away without storing them or passing them to the AI, and your phone reads your card itself, as it always has.</p>
 <p><strong>What is sent, and why.</strong> Only to read your card, the app sends:</p>
 <ul>
   <li>One photo of each page of your card (three at most), made smaller on your phone, without hidden details such as where the picture was taken.</li>
   <li>Your language, the app version, your phone's code and the signature.</li>
 </ul>
 <p>It does not send your name, your photo, your games, your other cards, or what your phone already read.</p>
-<p><strong>Where it goes.</strong> The photos go to our server on Amazon Web Services, in the United States. For now our server sends them to Anthropic, the maker of the AI model (Claude), also in the United States, where the AI reads them and sends the card back to our server. Anthropic does not use them to train its models, and deletes them, and the card it read, within 30 days.</p>
+<p><strong>Where it goes.</strong> The photos go to our server on Amazon Web Services, in the United States. For now our server sends them to Anthropic, the maker of the AI model (Claude), also in the United States, where the AI reads them and sends the card back to our server. Anthropic does not use them to train its models, and deletes them, and the card it read, within 30 days, unless the law or its safety checks require it to keep them longer.</p>
 <p><strong>What is kept.</strong> The photos are deleted right after the AI reads them, also when the reading fails; if anything is left over, a storage rule deletes it within a day. The card the AI read is kept only until your phone collects it, and is deleted then, or after one hour if it never does. Nothing of your card is kept on the server, and the server's logs never hold a photo or any card text. The server keeps only when your phone's code started each reading, to apply a limit on readings per 30 days, and deletes that 31 days after your last reading. Anthropic's own copy is deleted as said above.</p>
 <p>The card the AI read is saved on your phone like any card you add, marked "Read by AI" until you confirm each hand.</p>
 <p>Only photograph a card that is yours.</p>
 
 <h2 id="iphone">8. The iPhone check</h2>
-<p>On an iPhone that already has a phone code, the app asks Apple's App Attest service, once, to confirm that it is a real copy of this app on a real iPhone. This helps stop fake phones from using up the free answers and the feedback. The check runs on its own a moment after the app opens, so it also runs before a card's photos go to the AI card reader. It sends nothing about your card or its photos.</p>
-<p>The app sends us Apple's confirmation, a key number Apple's service made for this app, the app version, your phone's code and the signature. We keep a record that your code was checked (that key number, the app version, and when), and nothing else. The record has no end date, because it is what lets your phone keep using the free features; we delete it when you ask. It does not include your name, your Apple account or your games. If the check fails, nothing changes in the app.</p>
+<p>On an iPhone that already has a phone code, the app asks Apple's App Attest service, once, to confirm that it is a real copy of this app on a real iPhone. This helps stop fake phones from using up the free answers and the AI card reader. The check runs on its own a moment after the app opens, so it also runs before a card's photos go to the AI card reader. It sends nothing about your card or its photos.</p>
+<p>The app sends us Apple's confirmation, a key number Apple's service made for this app, the app version, your phone's code and the signature. We keep a record that your code was checked (that key number, the app version, the type of check, when it was first and last done, and how many times), and nothing else. The record has no end date, because it is what lets your phone keep using the free features; we delete it when you ask. It does not include your name, your Apple account or your games. If the check fails, you can still play, but the 5 free answers and the AI card reader do not work on that iPhone. The app tries again later.</p>
 <p>Android phones do not do this check yet.</p>
 
 <h2 id="logs">9. Server logs</h2>
-<p>Like any internet service, our server sees the internet (IP) address of each request. To spot and stop abuse, its access log records that address, the time, which feature the request was for, and the result. The log is deleted after 14 days. It never records what you asked or wrote, or any photo or card text. An IP address can show roughly where a network is, but we do not use it to locate anyone.</p>
+<p>Like any internet service, our server sees the internet (IP) address of each request. To spot and stop abuse, its access log records that address, the time, which feature the request was for, the size and speed of the answer, and the result. A second log records the kind of request, the language, sizes, times, cost and the result, with a short one-way tag made from your phone's code. Both logs are deleted after 14 days. They never record what you asked or wrote, or any photo or card text. An IP address can show roughly where a network is, but we do not use it to locate anyone.</p>
 <p>The server also counts requests from each network in each minute, under a one-way code made from the address and kept apart from your phone's code. Those counts delete themselves within a few days.</p>
 
 <h2 id="others">10. Companies that help us</h2>
 <p>We do not sell your data or share it for advertising. These companies handle it only to run the features above, on our behalf:</p>
 <ul>
   <li><strong>Amazon Web Services</strong> runs our server and stores the data described on this page, in the United States. It also runs the AI model for the tutor, through Amazon Bedrock.</li>
-  <li><strong>Anthropic</strong>, the maker of the AI model, receives the same tutor request directly only when Amazon's service is too busy to answer. For now it also receives the photos of your card from our server and reads them (section 7), and deletes them within 30 days.</li>
+  <li><strong>Anthropic</strong>, the maker of the AI model, receives the same tutor request directly only when Amazon's service is too busy to answer, and deletes it and the answer within 30 days, unless the law or its safety checks require it to keep them longer. For now it also receives the photos of your card from our server and reads them (section 7), and deletes them within 30 days.</li>
   <li><strong>GitHub</strong> stores the private feedback reports.</li>
   <li><strong>Apple</strong> provides the iPhone check (section 8) and sells the membership and the tile sets (section 11).</li>
 </ul>
@@ -200,7 +200,7 @@
 <p>If you turn on the daily reminder, your phone schedules it by itself. There is no push service, and no reminder data is sent to us. You can turn it off in Profile or in your phone's settings.</p>
 <p>Now and then the app may show the App Store or Google Play rating prompt. That prompt belongs to Apple or Google; we do not learn who rated or what they said. Our own "How was this game?" question is different: section 6 says what it sends.</p>
 <p><strong>Purchases.</strong> The membership and the tile sets are sold by Apple through the App Store, under your Apple Account. Apple handles the payment, any free days and any refund; we never see your name, your email, your Apple Account or your payment details.</p>
-<p>When you have a membership, the app sends our server Apple's signed record of it, with your phone's code and the signature, so the bird answers you as a member. Apple's record names the plan, its purchase numbers, when it started and when it ends, the App Store country and price, whether it came from an offer code, and whether it is a test purchase. We keep only the plan, the purchase numbers, when it ends and whether it is a test, with your phone's code, until about 30 days after the membership ends. One membership works this way on up to 5 phones.</p>
+<p>When you have a membership, the app sends our server Apple's signed record of it, with your phone's code and the signature, so the bird answers you as a member. Apple's record names the plan, its purchase numbers, when it started and when it ends, the App Store country and price, whether it came from an offer code, and whether it is a test purchase. We keep only the plan, the purchase numbers, until when it counts and whether it is a test, with your phone's code. The app sends the record again while you are a member; we delete it about 30 days after the membership ends, or about 65 days after the app last sent it, whichever comes first. One membership works this way on up to 5 phones.</p>
 <p>If we give you an offer code, you use it on Apple's own code screen ("I have a code" in the app opens it) or through our link to that screen. Apple checks the code. We do not learn who used it, except through Apple's record above once it gives you a membership.</p>
 <p>A tile set you buy is recorded only on your phone and in your Apple Account; nothing about it is sent to us.</p>
 
